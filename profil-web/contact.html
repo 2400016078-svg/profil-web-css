@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Fiky Ramahdani</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="foto.jpg" alt="Foto profil Fiky Ramahdani" class="foto-profil">
+        <div>
+            <h1>Fiky Ramahdani</h1>
+            <p class="subjudul">Mahasiswa Sistem Informasi, Universitas Ahmad Dahlan</p>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="aktif">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Form Kontak</h2>
+            <form action="#" method="post" id="form-kontak">
+                <p>
+                    <label for="nama">Nama</label><br>
+                    <input type="text" id="nama" name="nama" required>
+                </p>
+
+                <p>
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="telepon">Nomor HP</label><br>
+                    <input type="tel" id="telepon" name="telepon">
+                </p>
+
+                <p>
+                    <label for="subjek">Subjek</label><br>
+                    <select id="subjek" name="subjek">
+                        <option value="umum">Pertanyaan umum</option>
+                        <option value="kerja-sama">Kerja sama proyek</option>
+                        <option value="lainnya">Lainnya</option>
+                    </select>
+                </p>
+
+                <p>
+                    Balas lewat:<br>
+                    <input type="radio" id="balas-email" name="balas" value="email" checked>
+                    <label for="balas-email">Email</label>
+                    <input type="radio" id="balas-wa" name="balas" value="whatsapp">
+                    <label for="balas-wa">WhatsApp</label>
+                </p>
+
+                <p>
+                    <label for="pesan">Pesan</label><br>
+                    <textarea id="pesan" name="pesan" rows="5" cols="40" required></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="setuju" name="setuju" required>
+                    <label for="setuju">Data yang saya isi sudah benar</label>
+                </p>
+
+                <p>
+                    <button type="submit">Kirim</button>
+                    <input type="reset" value="Reset">
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Media Sosial</h2>
+            <ul>
+                <li><a href="https://www.instagram.com/kyyramdni/" target="_blank">Instagram</a></li>
+                <li><a href="https://github.com/2400016078-svg" target="_blank">GitHub</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Lokasi Kampus</h2>
+            <p>Universitas Ahmad Dahlan, Yogyakarta</p>
+            <iframe width="600" height="400"
+                src="https://www.google.com/maps?q=Universitas+Ahmad+Dahlan+Kampus+4+Yogyakarta&output=embed"
+                title="Peta Universitas Ahmad Dahlan"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fiky Ramahdani - 2400016078</p>
+    </footer>
+</body>
+</html>
